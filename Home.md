@@ -1,4 +1,3 @@
-# Motivation
 
 The so-called _modern_ Internet (or Internet 2.0 as it was once called) is one in which you are no longer a mere mortal; you
 become a guinea pig in constant experimentation where the end goal is to know everything about you, what you are doing, what you
